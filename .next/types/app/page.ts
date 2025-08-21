@@ -1,4 +1,4 @@
-// File: C:\Users\Desktop\Future-fs-03\app\page.tsx
+// File: D:\FS-Task-02\Apple-Brand-redesign\app\page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
